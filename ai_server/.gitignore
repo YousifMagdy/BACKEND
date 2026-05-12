@@ -1,0 +1,23 @@
+# AI Server Specific Ignore Rules
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Large Data
+*.keras
+*.h5
+*.model
+*.pb
+*.weights
+*.pkl
+*.npy
+*.npz
+checkpoints/
+export/
+
+# Logs
+*.log
+
+# Local/Secret files
+.env

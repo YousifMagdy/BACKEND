@@ -12,6 +12,7 @@ exports.analyzeImage = async (req, res) => {
         });
 
         const prediction = ai.data.result;
+        const confidenceData = ai.data.confidence;
 
         const disease = Array.isArray(prediction)
             ? prediction[0]
@@ -21,7 +22,7 @@ exports.analyzeImage = async (req, res) => {
             user: req.user.id,
             imageUrl: uploaded.secure_url,
             disease,
-            confidence: null
+            confidence: confidenceData
         });
 
         res.json(saved);

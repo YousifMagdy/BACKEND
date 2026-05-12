@@ -4,6 +4,7 @@ const resultSchema = new mongoose.Schema({
   user: { type: mongoose.Schema.Types.ObjectId, ref: "User" },
   imageUrl: String,
   disease: String,
+  confidence: Object,
   need_action : Boolean,
 }, { timestamps: true });
 
